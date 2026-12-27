@@ -16,7 +16,7 @@ const LOGOS = {
   university: {
     label: "University",
     title: "University of Sindh (Jamshoro)",
-    url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7P2Yg3PF4RWjGx7o5gVkSiYcivRgg5fZbqPi0gsARBw&s=10",
+    url: "https://sindhsuperiorservices.online/sindh-university-logo.jpeg",
     btnClass: "btn-university"
   }
 }
