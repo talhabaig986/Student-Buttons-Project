@@ -61,6 +61,16 @@ const UserList = () => {
                   src={activeLogo.url}
                   alt={activeLogo.title}
                   className="logo-image"
+                  style={
+                    selectedLogo === "university"
+                      ? {
+                          borderRadius: "50%",
+                          clipPath: "circle(48% at 50% 50%)",
+                          transform: "scale(1.06)",
+                          mixBlendMode: "normal"
+                        }
+                      : undefined
+                  }
                 />
               </div>
               <p className="logo-title">{activeLogo.title}</p>
