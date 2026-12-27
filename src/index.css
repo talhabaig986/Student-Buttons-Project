@@ -144,6 +144,12 @@ body {
   mix-blend-mode: multiply;
   display: block;
 }
+.logo-image.is-circle {
+  border-radius: 50%;
+  clip-path: circle(48% at 50% 50%);
+  transform: scale(1.06);
+  mix-blend-mode: normal;
+}
 
 .logo-title {
   margin: 0;
